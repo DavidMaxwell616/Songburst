@@ -1,0 +1,62 @@
+{
+  "50s": [
+    { "difficulty": "easy", "year": 1956, "song": "Hound Dog", "artist": "Elvis Presley", "prompt": "You ain't nothin' but a ____\"", "answer": "hound dog", "alternates": ["dog"] },
+    { "difficulty": "easy", "year": 1954, "song": "Earth Angel", "artist": "The Penguins", "prompt": "Earth angel, will you be ____\"", "answer": "mine", "alternates": [] },
+    { "difficulty": "medium", "year": 1957, "song": "You Send Me", "artist": "Sam Cooke", "prompt": "You send me, honest you do, you thrill me, I know you ____\"", "answer": "do", "alternates": [] },
+    { "difficulty": "medium", "year": 1958, "song": "At Last", "artist": "Etta James", "prompt": "At last, my love has come ____\"", "answer": "along", "alternates": [] },
+    { "difficulty": "deep", "year": 1957, "song": "Peggy Sue", "artist": "Buddy Holly", "prompt": "Oh Peggy, my Peggy Sue, well I love you gal, yes I love you Peggy ____\"", "answer": "sue", "alternates": [] },
+    { "difficulty": "deep", "year": 1958, "song": "La Bamba", "artist": "Ritchie Valens", "prompt": "Para bailar la Bamba, se necesita una poca de ____\"", "answer": "gracia", "alternates": [] },
+    { "difficulty": "expert", "year": 1959, "song": "Dream Lover", "artist": "Bobby Darin", "prompt": "Dream lover, where are ____\"", "answer": "you", "alternates": [] },
+    { "difficulty": "expert", "year": 1958, "song": "Johnny B. Goode", "artist": "Chuck Berry", "prompt": "Go, Johnny, go, go, go Johnny ____\"", "answer": "go", "alternates": [] }
+  ],
+  "60s": [
+    { "difficulty": "easy", "year": 1963, "song": "I Want to Hold Your Hand", "artist": "The Beatles", "prompt": "I want to hold your ____\"", "answer": "hand", "alternates": [] },
+    { "difficulty": "easy", "year": 1964, "song": "Stop! In the Name of Love", "artist": "The Supremes", "prompt": "Stop, in the name of ____\"", "answer": "love", "alternates": [] },
+    { "difficulty": "medium", "year": 1967, "song": "Respect", "artist": "Aretha Franklin", "prompt": "R-E-S-P-E-C-T, find out what it means to ____\"", "answer": "me", "alternates": [] },
+    { "difficulty": "medium", "year": 1965, "song": "My Girl", "artist": "The Temptations", "prompt": "I've got sunshine on a cloudy ____\"", "answer": "day", "alternates": [] },
+    { "difficulty": "deep", "year": 1969, "song": "You Can't Always Get What You Want", "artist": "The Rolling Stones", "prompt": "You can't always get what you ____\"", "answer": "want", "alternates": [] },
+    { "difficulty": "deep", "year": 1966, "song": "Good Vibrations", "artist": "The Beach Boys", "prompt": "I'm pickin' up good ____\"", "answer": "vibrations", "alternates": [] },
+    { "difficulty": "expert", "year": 1967, "song": "All You Need Is Love", "artist": "The Beatles", "prompt": "All you need is ____\"", "answer": "love", "alternates": [] },
+    { "difficulty": "expert", "year": 1965, "song": "Like a Rolling Stone", "artist": "Bob Dylan", "prompt": "How does it feel to be on your own, with no direction ____\"", "answer": "home", "alternates": [] }
+  ],
+  "70s": [
+    { "difficulty": "easy", "year": 1977, "song": "Stayin' Alive", "artist": "Bee Gees", "prompt": "Stayin' ____\"", "answer": "alive", "alternates": [] },
+    { "difficulty": "easy", "year": 1971, "song": "Take Me Home, Country Roads", "artist": "John Denver", "prompt": "Take me home, country ____\"", "answer": "roads", "alternates": [] },
+    { "difficulty": "medium", "year": 1977, "song": "We Will Rock You", "artist": "Queen", "prompt": "We will, we will ____\"", "answer": "rock you", "alternates": [] },
+    { "difficulty": "medium", "year": 1976, "song": "Dancing Queen", "artist": "ABBA", "prompt": "You can dance, you can jive, having the time of your ____\"", "answer": "life", "alternates": [] },
+    { "difficulty": "deep", "year": 1976, "song": "Hotel California", "artist": "Eagles", "prompt": "You can check out any time you like, but you can never ____\"", "answer": "leave", "alternates": [] },
+    { "difficulty": "deep", "year": 1978, "song": "September", "artist": "Earth, Wind & Fire", "prompt": "Do you remember the 21st night of ____\"", "answer": "september", "alternates": [] },
+    { "difficulty": "expert", "year": 1975, "song": "Bohemian Rhapsody", "artist": "Queen", "prompt": "Mama, just killed a man, put a gun against his ____\"", "answer": "head", "alternates": [] },
+    { "difficulty": "expert", "year": 1971, "song": "Imagine", "artist": "John Lennon", "prompt": "You may say I'm a dreamer, but I'm not the only ____\"", "answer": "one", "alternates": [] }
+  ],
+  "80s": [
+    { "difficulty": "easy", "year": 1983, "song": "Sweet Dreams (Are Made of This)", "artist": "Eurythmics", "prompt": "Sweet dreams are made of ____\"", "answer": "this", "alternates": [] },
+    { "difficulty": "easy", "year": 1987, "song": "Never Gonna Give You Up", "artist": "Rick Astley", "prompt": "Never gonna give you ____\"", "answer": "up", "alternates": [] },
+    { "difficulty": "medium", "year": 1981, "song": "Don't Stop Believin'", "artist": "Journey", "prompt": "Hold on to that ____\"", "answer": "feeling", "alternates": [] },
+    { "difficulty": "medium", "year": 1982, "song": "Eye of the Tiger", "artist": "Survivor", "prompt": "It's the eye of the tiger, it's the thrill of the ____\"", "answer": "fight", "alternates": [] },
+    { "difficulty": "deep", "year": 1980, "song": "Once in a Lifetime", "artist": "Talking Heads", "prompt": "And you may find yourself living in a shotgun ____\"", "answer": "shack", "alternates": [] },
+    { "difficulty": "deep", "year": 1984, "song": "Take On Me", "artist": "a-ha", "prompt": "Take on me, take me ____\"", "answer": "on", "alternates": [] },
+    { "difficulty": "expert", "year": 1983, "song": "Blue Monday", "artist": "New Order", "prompt": "How does it feel to treat me like you ____\"", "answer": "do", "alternates": [] },
+    { "difficulty": "expert", "year": 1982, "song": "Maneater", "artist": "Hall & Oates", "prompt": "Oh here she comes, watch out boy she'll chew you ____\"", "answer": "up", "alternates": [] }
+  ],
+  "90s": [
+    { "difficulty": "easy", "year": 1998, "song": "...Baby One More Time", "artist": "Britney Spears", "prompt": "Hit me baby one more ____\"", "answer": "time", "alternates": [] },
+    { "difficulty": "easy", "year": 1999, "song": "I Want It That Way", "artist": "Backstreet Boys", "prompt": "Tell me why, ain't nothin' but a heart____\"", "answer": "ache", "alternates": ["heartache"] },
+    { "difficulty": "medium", "year": 1991, "song": "Smells Like Teen Spirit", "artist": "Nirvana", "prompt": "With the lights out, it's less ____\"", "answer": "dangerous", "alternates": [] },
+    { "difficulty": "medium", "year": 1995, "song": "Waterfalls", "artist": "TLC", "prompt": "Don't go chasing ____\"", "answer": "waterfalls", "alternates": [] },
+    { "difficulty": "deep", "year": 1997, "song": "Tubthumping", "artist": "Chumbawamba", "prompt": "I get knocked down, but I get up ____\"", "answer": "again", "alternates": [] },
+    { "difficulty": "deep", "year": 1992, "song": "Jump", "artist": "Kris Kross", "prompt": "Jump, jump, the Daddy Mac will make you ____\"", "answer": "jump", "alternates": [] },
+    { "difficulty": "expert", "year": 1993, "song": "Loser", "artist": "Beck", "prompt": "I'm a loser baby, so why don't you ____\"", "answer": "kill me", "alternates": [] },
+    { "difficulty": "expert", "year": 1995, "song": "Wonderwall", "artist": "Oasis", "prompt": "Because maybe, you're gonna be the one that saves ____\"", "answer": "me", "alternates": [] }
+  ],
+  "2000s": [
+    { "difficulty": "easy", "year": 2004, "song": "Since U Been Gone", "artist": "Kelly Clarkson", "prompt": "Since you've been ____\"", "answer": "gone", "alternates": [] },
+    { "difficulty": "easy", "year": 2003, "song": "Hey Ya!", "artist": "OutKast", "prompt": "Shake it like a Polaroid ____\"", "answer": "picture", "alternates": [] },
+    { "difficulty": "medium", "year": 2002, "song": "Lose Yourself", "artist": "Eminem", "prompt": "You only get one shot, do not miss your chance to ____\"", "answer": "blow", "alternates": [] },
+    { "difficulty": "medium", "year": 2006, "song": "Apologize", "artist": "OneRepublic", "prompt": "It's too late to apologize, it's too ____\"", "answer": "late", "alternates": [] },
+    { "difficulty": "deep", "year": 2010, "song": "Not Afraid", "artist": "Eminem", "prompt": "I'm not afraid to take a ____\"", "answer": "stand", "alternates": [] },
+    { "difficulty": "deep", "year": 2008, "song": "Poker Face", "artist": "Lady Gaga", "prompt": "Can't read my, can't read my, no he can't read my poker ____\"", "answer": "face", "alternates": [] },
+    { "difficulty": "expert", "year": 2007, "song": "Umbrella", "artist": "Rihanna", "prompt": "You can stand under my ____\"", "answer": "umbrella", "alternates": [] },
+    { "difficulty": "expert", "year": 2005, "song": "Gold Digger", "artist": "Kanye West feat. Jamie Foxx", "prompt": "Now I ain't sayin' she a gold ____, but she ain't messin' with no broke...\"", "answer": "digger", "alternates": [] }
+  ]
+}
