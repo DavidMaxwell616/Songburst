@@ -71,7 +71,7 @@ export class GameScene extends Phaser.Scene {
             color: "#9eb7ff"
         }).setOrigin(0.5, 0);
 
-        this.promptText = this.add.text(width / 2, topY + 92, "", {
+        this.promptText = this.add.text(width / 2, topY + 162, "", {
             fontFamily: "Arial Black",
             fontSize: width < 500 ? "28px" : "36px",
             color: "#ffffff",
@@ -81,7 +81,7 @@ export class GameScene extends Phaser.Scene {
 
         this.metaText = this.add.text(width / 2, topY + panelH - 76, "", {
             fontFamily: "Arial",
-            fontSize: width < 500 ? "16px" : "18px",
+            fontSize: width < 500 ? "32px" : "42px",
             color: "#bfcaf1",
             align: "center",
             wordWrap: { width: width - 60 }
@@ -141,6 +141,20 @@ export class GameScene extends Phaser.Scene {
         return chosen;
     }
 
+    normalizeAnswer(str) {
+        return String(str || "")
+            .toLowerCase()
+            .trim()
+            .replace(/[^\w\s]/g, "")
+            .replace(/\s+/g, " ");
+    }
+
+    isCorrect(input, question) {
+        const value = this.normalizeAnswer(input);
+        if (value === this.normalizeAnswer(question.answer)) return true;
+        return (question.alternates || []).some(alt => value === normalizeAnswer(alt));
+    }
+
     loadNextQuestion() {
         GAME.currentQuestion = this.getQuestion(GAME.category, GAME.difficulty);
         GAME.questionStartTime = this.time.now;
@@ -181,7 +195,7 @@ export class GameScene extends Phaser.Scene {
 
         const q = GAME.currentQuestion;
 
-        if (isCorrect(raw, q)) {
+        if (this.isCorrect(raw, q)) {
             const elapsed = (this.time.now - GAME.questionStartTime) / 1000;
             const speedBonus = Math.max(10, Math.round((8 - Math.min(elapsed, 8)) * 15));
             const basePoints = 100;
@@ -198,7 +212,7 @@ export class GameScene extends Phaser.Scene {
             this.flashFeedback(`CORRECT — ${q.answer.toUpperCase()}`, "#71f7a0");
             this.flashBonus(`+${basePoints} base  +${diffBonus} diff  +${speedBonus} speed`, "#ffe17a");
 
-            this.time.delayedCall(1800, () => {
+            this.time.delayedCall(4200, () => {
                 if (GAME.roundLive) this.loadNextQuestion();
             });
         } else {
@@ -208,7 +222,7 @@ export class GameScene extends Phaser.Scene {
             this.flashFeedback(`ANSWER: ${q.answer.toUpperCase()}`, "#ff8a8a");
             this.flashBonus("-2 seconds", "#ffba75");
 
-            this.time.delayedCall(2200, () => {
+            this.time.delayedCall(4200, () => {
                 if (GAME.roundLive && GAME.remainingTime > 0) this.loadNextQuestion();
                 else if (GAME.remainingTime <= 0) this.endRound();
             });
